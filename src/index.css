@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background-color: #0f172a;
+  color: #ffffff;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.container {
+  text-align: center;
+  background: #1e2f4a;
+  padding: 70px;
+  border-radius: 12px;
+}
+.header{
+  font-size: 40px;
+  padding-bottom: 10px;
+  color: beige;
+}
+.controls{
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px;
+}
+.reset-btn{
+  background-color: beige;
+  font-size: 30px;
+  padding: 5px;
+}
+.increase-btn{
+  width: 50px;
+  height: 50px;
+  background-color: rgb(17, 175, 17);
+  font-size: 30px;
+  padding: 5px;
+}
+.decrease-btn{
+  width: 50px;
+  height: 50px;
+  background-color: rgb(185, 67, 67);
+  font-size: 30px;
+  padding: 5px;
+}
+.number{
+  width: 50px;
+  height: 50px;
+  font-size: 30px;
+  padding:5px;
+}
